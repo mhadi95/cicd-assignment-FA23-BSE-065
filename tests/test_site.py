@@ -48,7 +48,7 @@ def test_button_click_shows_message(driver):
     WebDriverWait(driver, 5).until(
         EC.text_to_be_present_in_element((By.ID, "message"), "passed")
     )
-    assert driver.find_element(By.ID, "message").text == "Pipeline test passed!"
+    assert driver.find_element(By.ID, "message").text == "Pipeline test passed! (Version 2, deployed by webhook)"
 
 
 def test_text_box_input(driver):
